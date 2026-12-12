@@ -10,80 +10,33 @@
 <meta property="og:title" content="Harmony-NG for iPhone and iPad">
 <meta property="og:image" content="https://www.avivarma.ca/harmony-ng-ios/icon.png">
 <link rel="icon" href="icon.png">
-<style>
-*{box-sizing:border-box}
-body{margin:0;color:#132338;background:#f4f7fa;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-.wrap{width:min(1080px,89%);margin:auto}
-a{color:#006493;text-underline-offset:.22em}
-a:hover{text-decoration-thickness:2px}
-a:focus-visible,summary:focus-visible{outline:3px solid #1593cc;outline-offset:5px}
-header{background:radial-gradient(ellipse at 80% 55%,#103651 0%,transparent 53%),#091421;color:white;overflow:hidden}
-nav,nav div,.actions,footer .wrap{display:flex;align-items:center;gap:clamp(16px,3vw,34px)}
-nav,footer .wrap{justify-content:space-between}
-nav{font-size:15px;padding:22px 0;border-bottom:1px solid #ffffff22}
-nav a,.actions a{color:inherit;text-decoration:none}
-nav a:hover,.actions a:hover{text-decoration:underline}
-nav strong{font-size:19px;letter-spacing:-.6px}
-.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;padding:clamp(60px,8vw,98px) 0;gap:48px}
-.eyebrow{color:#53e6d5;font-size:13px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
-h1,h2,h3,p{margin:0}
-h1,h2{letter-spacing:-.045em;line-height:1.08}
-h1{font-size:clamp(48px,5.5vw,76px);margin:16px 0 24px}
-.hero p{color:#cedeea;font-size:clamp(17px,1.6vw,20px);max-width:47ch}
-.actions{margin-top:32px;flex-wrap:wrap;font-weight:600;font-size:16px}
-.actions a:first-child{color:#061727;background:#63ebdb;padding:13px 23px;border-radius:40px}
-.art{display:grid;place-items:center;position:relative;isolation:isolate}
-.art img{width:62%;height:auto;border-radius:23%;box-shadow:0 22px 42px #00101b80}
-.art:before,.art:after{content:"";position:absolute;width:92%;aspect-ratio:1;border:1px solid #44dfeb40;border-radius:50%;z-index:-1}
-.art:after{width:116%;border-color:#44dfeb22;box-shadow:0 0 0 50px #44dfeb08}
-main section{padding:clamp(46px,6vw,78px) 0;border-bottom:1px solid #cedae4}
-h2{font-size:clamp(32px,3.6vw,46px)}
-h3,summary{font-size:20px;line-height:1.35;letter-spacing:-.022em;font-weight:650}
-main p{margin-top:12px;color:#42556a}
-ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:0;margin:34px 0 0;counter-reset:step}
-li:before{counter-increment:step;content:"0" counter(step);display:block;color:#007975;font-size:15px;letter-spacing:.09em;font-weight:700;margin-bottom:9px}
-.split{display:grid;grid-template-columns:1fr 1.8fr;gap:48px}
-details{border-bottom:1px solid #cedae4}
-details:last-child{border:0}
-summary{cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:20px 0;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";color:#007975}
-details[open] summary:after{content:"−"}
-details p{margin:0 0 24px}
-#support{border:0}
-#support h2{margin-top:15px}
-#support a{font-weight:600;overflow-wrap:anywhere}
-footer{background:#e7eef4;color:#42556a;font-size:14px;padding:32px 0}
-footer p{max-width:78ch}
-footer a{white-space:nowrap}
-@media(max-width:740px){
-nav strong{font-size:17px}nav{font-size:14px}
-.hero,ol,.split{grid-template-columns:1fr;gap:28px}
-.art{grid-row:1;width:144px;justify-self:start;place-items:start}
-.art img{width:92px}.art:before,.art:after{display:none}
-.hero{padding:38px 0 52px}h1{font-size:clamp(40px,10vw,58px)}
-#support h2{margin:0}
-summary{font-size:18px}
-footer .wrap{flex-wrap:wrap}
-}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
 <div class="wrap">
-<nav aria-label="Main"><strong>Harmony-NG</strong><div><a href="#setup">Setup</a><a href="#support">Help</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><strong>Harmony-NG</strong><div><a href="#setup">Setup</a><a href="#beta">TestFlight</a><a href="#support">Help</a><a href="privacy/">Privacy</a><a href="#contact">Contact</a></div></nav>
 <div class="hero">
 <div>
 <div class="eyebrow">For iPhone and iPad</div>
 <h1>Your home theatre,<br>one tap away.</h1>
 <p>Start movie night, switch inputs or turn down the volume. Harmony-NG puts your activities and device controls on one screen and connects directly to your Hub at home.</p>
-<div class="actions"><a href="#setup">Get connected</a><a href="#support">Troubleshooting ↓</a></div>
+<div class="actions"><a href="#setup">Get connected</a><a href="#beta">TestFlight beta ↓</a></div>
 </div>
 <div class="art"><img src="icon.png" width="1024" height="1024" alt=""></div>
 </div>
 </div>
 </header>
 <main class="wrap">
+<section class="split" id="beta">
+<div><div class="eyebrow">iOS 15 or later · iPhone and iPad</div><h2>Try the beta</h2></div>
+<div>
+<p>Install <a href="https://apps.apple.com/app/testflight/id899247664">TestFlight from Apple</a> on the device you’ll use with your Hub. If you have an invitation, open it on that device, accept it and tap <strong>Install</strong>.</p>
+<p id="beta-status">Public testing hasn’t opened yet. The invitation link will appear here once the beta is approved and available.</p>
+<p>Try finding your Hub, signing in again, switching activities and using your remote. On a Companion, press each smart home key and check the name and highlight in <strong>Remotes</strong>. The lights run down the left and the plugs down the right.</p>
+<p>Use <strong>Send Beta Feedback</strong> in TestFlight or <a href="#contact">contact support</a>. Remove personal details from screenshots. Read <a href="privacy/#testflight">what Apple shares during testing</a>.</p>
+</div>
+</section>
 <section id="setup">
 <h2>Connect your first Hub</h2>
 <ol>
@@ -102,11 +55,16 @@ footer .wrap{flex-wrap:wrap}
 <details><summary>Can I control the Hub away from home?</summary><p>The app is designed for a trusted local network. The Hub connection uses unencrypted HTTP and WebSockets. Keep your Hub off the public internet and use a password unique to the Hub.</p></details>
 </div>
 </section>
+<section class="split" id="privacy">
+<h2>Your data</h2>
+<div><h3>Control stays on your network</h3>
+<p>Your device communicates directly with your Hub. You can remove saved sign-ins, forget a Hub and clear local diagnostics. The <a href="privacy/">privacy policy</a> explains how this works and what happens if you send feedback or visit this site.</p></div>
+</section>
 <section id="contact" class="split">
 <h2>iOS support</h2>
 <div>
 <h3><a href="mailto:HarshvardhanV98@gmail.com?subject=Harmony-NG%20iOS%20support">HarshvardhanV98@gmail.com</a></h3>
-<p>Email Avi Varma with your iPhone or iPad model, app version, Hub firmware version and what happened. Include the steps that led to the issue. Leave out passwords, sign-in tokens and network addresses.</p>
+<p>Email Avi Varma with your iPhone or iPad model, app version, Hub firmware version and what happened. Include the steps that led to the issue. Leave out passwords, sign-in tokens, pairing codes and network addresses.</p>
 </div>
 </section>
 </main>
