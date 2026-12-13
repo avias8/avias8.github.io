@@ -107,7 +107,8 @@ h1 span { color: var(--mint) }
 .download h4 + p, .platform p + p { margin-top: 7px }
 .beta, .caution { border-radius: 13px; padding: 17px 19px; margin-block: 18px 16px; background: #eff8f8 }
 .beta h4 { color: #005f5b }
-.beta p + p { margin-top: 9px }
+.beta .button { margin-block: 15px; background: var(--sea) }
+.beta .button:hover { background: #005651 }
 .caution { display: flex; align-items: flex-start; gap: 12px; background: #fff6e5; color: #724108 }
 .caution p { color: #624625 }
 .caution svg { margin-top: 2px }
@@ -128,6 +129,14 @@ h1 span { color: var(--mint) }
 .source a:hover, .copy:hover { text-decoration: underline }
 .source svg { width: 17px; height: 17px }
 .copy { color: var(--link); gap: 7px; padding: 8px 0 }
+
+.library { border-top: 1px solid var(--line) }
+.library figure { min-width: 0; text-align: center }
+.library-shots { display: flex; justify-content: center; gap: 5%; align-items: start; padding-bottom: 26px }
+.library-shots a { width: min(45%, 222px); cursor: zoom-in }
+.library-shots a + a { margin-top: 32px }
+.library-shots img { border-radius: 14% / 6.45%; box-shadow: 0 0 0 5px var(--night), 0 14px 26px #132e4e32 }
+.library figcaption { font-size: .89rem; color: var(--slate) }
 
 .tour { background: radial-gradient(ellipse at 78% 61%,#12324b,transparent 60%),#0a1423 }
 .tour-note { color: #b5c9db; font-size: .96rem; max-width: 35ch }
