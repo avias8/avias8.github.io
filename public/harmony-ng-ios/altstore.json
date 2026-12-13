@@ -12,11 +12,21 @@
       "bundleIdentifier": "com.avias8.harmonyng",
       "developerName": "Harshvardhan Varma and Harmony-NG contributors",
       "subtitle": "A remote for Harmony-NG Hubs",
-      "localizedDescription": "Start activities, control devices and manage paired remotes over your home network. Requires a Hub running Harmony-NG firmware. Use a trusted network because the local connection can use unencrypted HTTP.",
+      "localizedDescription": "Start activities, control devices and manage paired remotes on your home network. Find infrared buttons in the Harmony IR Archive or import a ReadyWare file, then choose which activities use the device. Requires a Hub running Harmony-NG firmware. Use a trusted network because the Hub connection can use unencrypted HTTP.",
       "iconURL": "https://www.avivarma.ca/harmony-ng-ios/icon.png",
       "tintColor": "036B65",
       "category": "utilities",
       "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "8",
+          "date": "2026-12-13",
+          "localizedDescription": "Open Devices → Add or manage devices as a Hub administrator. Search the Harmony IR Archive, import ReadyWare JSON, add missing buttons and review activity changes before saving.",
+          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/apple-preview-3/Harmony-NG-iOS-1.0.0-8.ipa",
+          "size": 9158481,
+          "minOSVersion": "15.0",
+          "sha256": "e08e21abef366e5ced7cf86e80cd8e9bbff0310edd5054b7a224be64f4d46a0b"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "5",
@@ -44,7 +54,19 @@
           "NSFaceIDUsageDescription": "Unlock your saved sign-in for the Harmony Hub you choose.",
           "NSLocalNetworkUsageDescription": "Harmony-NG finds and controls your Harmony Hubs on this network."
         }
-      }
+      },
+      "screenshots": [
+        {
+          "imageURL": "https://www.avivarma.ca/harmony-ng-ios/screens/library-commands.webp",
+          "width": 1320,
+          "height": 2868
+        },
+        {
+          "imageURL": "https://www.avivarma.ca/harmony-ng-ios/screens/library-activities.webp",
+          "width": 1320,
+          "height": 2868
+        }
+      ]
     }
   ],
   "news": []
