@@ -76,3 +76,7 @@ ul{padding-left:22px;color:#42556a}
 ul li{margin:12px 0}
 ul li:before{content:none}
 @media(max-width:560px){nav{align-items:flex-start;flex-direction:column;gap:6px}nav div{gap:6px 16px}nav strong{font-size:19px}.actions{gap:18px}.split{gap:22px}}
+#early-access{scroll-margin-top:16px}
+#early-access .eyebrow{color:#036b65;margin-bottom:12px}
+#early-access h3:not(:first-child){margin-top:28px}
+#early-access a{font-weight:600;overflow-wrap:anywhere}
