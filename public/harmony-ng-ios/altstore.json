@@ -19,6 +19,16 @@
       "versions": [
         {
           "version": "1.0.0",
+          "buildVersion": "5",
+          "date": "2026-12-13",
+          "localizedDescription": "Manage plugins under Devices and Remotes. Combine an Apple TV with an existing infrared device and recover Matter pairing codes from Setup.",
+          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/apple-preview-2/Harmony-NG-iOS-1.0.0-5.ipa",
+          "size": 8994505,
+          "minOSVersion": "15.0",
+          "sha256": "1917cac117e111b5a5c3b79355290729436dc145193bed64dbf530740cdf247a"
+        },
+        {
+          "version": "1.0.0",
           "buildVersion": "4",
           "date": "2026-12-12",
           "localizedDescription": "First GitHub preview. Browse activities, control devices and see which button you pressed on a paired remote.",
