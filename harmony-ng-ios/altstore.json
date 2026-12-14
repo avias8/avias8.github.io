@@ -22,7 +22,7 @@
           "buildVersion": "8",
           "date": "2026-12-13",
           "localizedDescription": "Open Devices → Add or manage devices as a Hub administrator. Search the Harmony IR Archive, import ReadyWare JSON, add missing buttons and review activity changes before saving.",
-          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/apple-preview-3/Harmony-NG-iOS-1.0.0-8.ipa",
+          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/harmony-ng-0.60.0-preview.2/Harmony-NG-iOS-1.0.0-8.ipa",
           "size": 9158481,
           "minOSVersion": "15.0",
           "sha256": "e08e21abef366e5ced7cf86e80cd8e9bbff0310edd5054b7a224be64f4d46a0b"
@@ -32,7 +32,7 @@
           "buildVersion": "5",
           "date": "2026-12-13",
           "localizedDescription": "Manage plugins under Devices and Remotes. Combine an Apple TV with an existing infrared device and recover Matter pairing codes from Setup.",
-          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/apple-preview-2/Harmony-NG-iOS-1.0.0-5.ipa",
+          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/harmony-ng-legacy-2026-12-14/Harmony-NG-iOS-1.0.0-5.ipa",
           "size": 8994505,
           "minOSVersion": "15.0",
           "sha256": "1917cac117e111b5a5c3b79355290729436dc145193bed64dbf530740cdf247a"
@@ -42,7 +42,7 @@
           "buildVersion": "4",
           "date": "2026-12-12",
           "localizedDescription": "First GitHub preview. Browse activities, control devices and see which button you pressed on a paired remote.",
-          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/apple-preview-1/Harmony-NG-iOS-1.0.0-4.ipa",
+          "downloadURL": "https://github.com/avias8/harmony-ng/releases/download/harmony-ng-legacy-2026-12-14/Harmony-NG-iOS-1.0.0-4.ipa",
           "size": 8863500,
           "minOSVersion": "15.0",
           "sha256": "767dd8f1e0d39477450c7742adb4166e75be3c95c614de335d6e41c28babc93a"
